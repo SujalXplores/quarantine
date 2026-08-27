@@ -1,0 +1,6 @@
+# Built binary, produced by `make build`.
+quarantine
+quarantine.exe
+
+# Runtime cache and content addressed store, created by `quarantine up`.
+.quarantine/

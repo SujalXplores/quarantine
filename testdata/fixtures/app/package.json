@@ -1,0 +1,10 @@
+{
+  "name": "demo-app",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "safe-pkg": "^1.0.0",
+    "evil-pkg": "^1.0.0",
+    "fresh-pkg": "^2.0.0"
+  }
+}

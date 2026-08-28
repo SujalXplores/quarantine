@@ -1,0 +1,39 @@
+{
+  "_id": "swapped-pkg",
+  "name": "swapped-pkg",
+  "description": "Serves different bytes on the second fetch of the same version.",
+  "dist-tags": {
+    "latest": "1.0.0"
+  },
+  "versions": {
+    "1.0.0": {
+      "name": "swapped-pkg",
+      "version": "1.0.0",
+      "description": "Serves different bytes on the second fetch of the same version.",
+      "license": "MIT",
+      "_npmUser": {
+        "name": "swap-maintainer",
+        "email": "swap-maintainer@example.invalid"
+      },
+      "maintainers": [
+        {
+          "name": "swap-maintainer",
+          "email": "swap-maintainer@example.invalid"
+        }
+      ],
+      "dist": {
+        "shasum": "5c6714f4d707e65ae12854300d70d0322328ce52",
+        "integrity": "sha512-Pj9fpR8OycDjKunz0jD0bWChPsBTSCdIMum/u3ShTPsJ8kZWkMiniYnuD9FkV5bLxiR+/J6Z83ZYFtdAZZtzxQ==",
+        "tarball": "https://registry.npmjs.org/swapped-pkg/-/swapped-pkg-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1400
+      }
+    }
+  },
+  "time": {
+    "1.0.0": "2024-06-11T09:30:00Z",
+    "created": "2024-06-11T09:30:00Z",
+    "modified": "2024-06-11T09:30:00Z"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "tiny-pkg",
+  "name": "tiny-pkg",
+  "description": "Forty bytes unpacked. There is nothing in it.",
+  "dist-tags": {
+    "latest": "1.0.0"
+  },
+  "versions": {
+    "1.0.0": {
+      "name": "tiny-pkg",
+      "version": "1.0.0",
+      "description": "Forty bytes unpacked. There is nothing in it.",
+      "license": "MIT",
+      "_npmUser": {
+        "name": "tiny-maintainer",
+        "email": "tiny-maintainer@example.invalid"
+      },
+      "maintainers": [
+        {
+          "name": "tiny-maintainer",
+          "email": "tiny-maintainer@example.invalid"
+        }
+      ],
+      "dist": {
+        "shasum": "45b920a82b3fc65c78197a64f8d86bc4a9dd3096",
+        "integrity": "sha512-PoA9rKAg91nN0cXIXhKfj/AX/EH2JNuIUM5L2m9PXljxphhzo3D6ceXbeR+KfMYEElurFncrhjP+YaPZYFNITg==",
+        "tarball": "https://registry.npmjs.org/tiny-pkg/-/tiny-pkg-1.0.0.tgz",
+        "fileCount": 1,
+        "unpackedSize": 40
+      }
+    }
+  },
+  "time": {
+    "1.0.0": "2024-06-11T09:30:00Z",
+    "created": "2024-06-11T09:30:00Z",
+    "modified": "2024-06-11T09:30:00Z"
+  },
+  "license": "MIT"
+}

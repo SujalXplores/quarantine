@@ -1,0 +1,90 @@
+{
+  "_id": "safe-pkg",
+  "name": "safe-pkg",
+  "description": "A package with nothing wrong with it.",
+  "dist-tags": {
+    "latest": "2.0.0"
+  },
+  "versions": {
+    "1.0.0": {
+      "name": "safe-pkg",
+      "version": "1.0.0",
+      "description": "A package with nothing wrong with it.",
+      "license": "MIT",
+      "_npmUser": {
+        "name": "safe-maintainer",
+        "email": "safe-maintainer@example.invalid"
+      },
+      "maintainers": [
+        {
+          "name": "safe-maintainer",
+          "email": "safe-maintainer@example.invalid"
+        }
+      ],
+      "dist": {
+        "shasum": "287570aa90a71199907b25c77994496899ec31bb",
+        "integrity": "sha512-q4EnDaep2ffdxXnYMY0Dm/Kidha65/4mdCrNuTg7O0SmQHvB9YuT/rrQiTGiM20aSsYeGLEdCQdhpVBrNXnhgw==",
+        "tarball": "https://registry.npmjs.org/safe-pkg/-/safe-pkg-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1352
+      }
+    },
+    "1.1.0": {
+      "name": "safe-pkg",
+      "version": "1.1.0",
+      "description": "A package with nothing wrong with it.",
+      "license": "MIT",
+      "dependencies": {
+        "tiny-pkg": "^1.0.0"
+      },
+      "_npmUser": {
+        "name": "safe-maintainer",
+        "email": "safe-maintainer@example.invalid"
+      },
+      "maintainers": [
+        {
+          "name": "safe-maintainer",
+          "email": "safe-maintainer@example.invalid"
+        }
+      ],
+      "dist": {
+        "shasum": "8ae57100614f094da841cb37097d627b3ace51da",
+        "integrity": "sha512-2gigwHvLaj7rp+f/ASclc+ORDOzPGQ8G5DSM3gsq0K5CL6QdcwI7SHaVXeq+3dlRoH6yfjNsa39WK9SmY1P8pA==",
+        "tarball": "https://registry.npmjs.org/safe-pkg/-/safe-pkg-1.1.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1412
+      }
+    },
+    "2.0.0": {
+      "name": "safe-pkg",
+      "version": "2.0.0",
+      "description": "A package with nothing wrong with it.",
+      "license": "MIT",
+      "_npmUser": {
+        "name": "someone-new",
+        "email": "someone-new@example.invalid"
+      },
+      "maintainers": [
+        {
+          "name": "someone-new",
+          "email": "someone-new@example.invalid"
+        }
+      ],
+      "dist": {
+        "shasum": "0c287b1d2ae9331bbb2a810a2927f063f316372b",
+        "integrity": "sha512-Z4qaFWFfL2r8HB8rxd+sWkKtukgnttBAP8zzr2UHqx63liONJ4Y3YExF2m/6kBBNlNUjS6nCoHm8JS2NLNjdUw==",
+        "tarball": "https://registry.npmjs.org/safe-pkg/-/safe-pkg-2.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1353
+      }
+    }
+  },
+  "time": {
+    "1.0.0": "2024-06-11T09:30:00Z",
+    "1.1.0": "2024-07-11T09:30:00Z",
+    "2.0.0": "2024-08-10T09:30:00Z",
+    "created": "2024-06-11T09:30:00Z",
+    "modified": "2024-08-10T09:30:00Z"
+  },
+  "license": "MIT"
+}

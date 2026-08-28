@@ -1,0 +1,87 @@
+{
+  "_id": "fresh-pkg",
+  "name": "fresh-pkg",
+  "description": "Its newest version was published minutes ago.",
+  "dist-tags": {
+    "latest": "2.0.1"
+  },
+  "versions": {
+    "1.0.0": {
+      "name": "fresh-pkg",
+      "version": "1.0.0",
+      "description": "Its newest version was published minutes ago.",
+      "license": "MIT",
+      "_npmUser": {
+        "name": "fresh-maintainer",
+        "email": "fresh-maintainer@example.invalid"
+      },
+      "maintainers": [
+        {
+          "name": "fresh-maintainer",
+          "email": "fresh-maintainer@example.invalid"
+        }
+      ],
+      "dist": {
+        "shasum": "5d86df156e062f90878f1a08c1716da9c187cf5c",
+        "integrity": "sha512-i7DEWPuoF7AQCOzVxVFpP+GhNVw8HtzdeDLlwI7MjVIbMhZo2Fep+AO0AWWNSXOAvevCxWPI8EUuKVTer85HUg==",
+        "tarball": "https://registry.npmjs.org/fresh-pkg/-/fresh-pkg-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1341
+      }
+    },
+    "2.0.0": {
+      "name": "fresh-pkg",
+      "version": "2.0.0",
+      "description": "Its newest version was published minutes ago.",
+      "license": "MIT",
+      "_npmUser": {
+        "name": "fresh-maintainer",
+        "email": "fresh-maintainer@example.invalid"
+      },
+      "maintainers": [
+        {
+          "name": "fresh-maintainer",
+          "email": "fresh-maintainer@example.invalid"
+        }
+      ],
+      "dist": {
+        "shasum": "67da311a4225199475c2115e2bb45e60b6be72ad",
+        "integrity": "sha512-1HsMN4RzR2VEP7bxln/FzuufD4+WOAyEj6XIxndB0ZucFRyGAIzHEcKborhvWxFo7RZClhdjhHvUGEs9ekkc2Q==",
+        "tarball": "https://registry.npmjs.org/fresh-pkg/-/fresh-pkg-2.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1342
+      }
+    },
+    "2.0.1": {
+      "name": "fresh-pkg",
+      "version": "2.0.1",
+      "description": "Its newest version was published minutes ago.",
+      "license": "MIT",
+      "_npmUser": {
+        "name": "fresh-maintainer",
+        "email": "fresh-maintainer@example.invalid"
+      },
+      "maintainers": [
+        {
+          "name": "fresh-maintainer",
+          "email": "fresh-maintainer@example.invalid"
+        }
+      ],
+      "dist": {
+        "shasum": "1be376611c96c2dd6c341f1a045662ffdb401aa3",
+        "integrity": "sha512-H4CfEwonrl+S/M08HTClPEaBVsdj5emCP2RXPfCF4KbhUa81hagJxSRJ+XKOY+k3PW3QndsBFM3gLkztxuJ3EQ==",
+        "tarball": "https://registry.npmjs.org/fresh-pkg/-/fresh-pkg-2.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1344
+      }
+    }
+  },
+  "time": {
+    "1.0.0": "2024-06-11T09:30:00Z",
+    "2.0.0": "2024-09-09T09:30:00Z",
+    "2.0.1": "2026-08-29T11:17:22Z",
+    "created": "2024-06-11T09:30:00Z",
+    "modified": "2026-08-29T11:17:22Z"
+  },
+  "license": "MIT"
+}

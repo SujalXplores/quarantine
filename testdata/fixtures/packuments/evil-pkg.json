@@ -1,0 +1,45 @@
+{
+  "_id": "evil-pkg",
+  "name": "evil-pkg",
+  "description": "Runs a postinstall script that writes a file to prove it executed.",
+  "dist-tags": {
+    "latest": "1.0.0"
+  },
+  "versions": {
+    "1.0.0": {
+      "name": "evil-pkg",
+      "version": "1.0.0",
+      "description": "Runs a postinstall script that writes a file to prove it executed.",
+      "license": "MIT",
+      "dependencies": {
+        "swapped-pkg": "^1.0.0"
+      },
+      "scripts": {
+        "postinstall": "node ./install.js"
+      },
+      "_npmUser": {
+        "name": "evil-maintainer",
+        "email": "evil-maintainer@example.invalid"
+      },
+      "maintainers": [
+        {
+          "name": "evil-maintainer",
+          "email": "evil-maintainer@example.invalid"
+        }
+      ],
+      "dist": {
+        "shasum": "96073325ccfc2801cdbc9c89802e9506cc2d30f0",
+        "integrity": "sha512-EPMxx2b3q/YdhU3ZVN/OUqf/rMATRPOCuxEeEeSrSHhdbQwXcfp7o4gTkJ4f8ToRXXN6Z2D4iHvNBCX4E+fQ8A==",
+        "tarball": "https://registry.npmjs.org/evil-pkg/-/evil-pkg-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1541
+      }
+    }
+  },
+  "time": {
+    "1.0.0": "2024-06-11T09:30:00Z",
+    "created": "2024-06-11T09:30:00Z",
+    "modified": "2024-06-11T09:30:00Z"
+  },
+  "license": "MIT"
+}

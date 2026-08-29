@@ -1,0 +1,22 @@
+=== go.mod ===
+module quarantine
+
+go 1.23
+=== go list -deps, packages from a module other than this one ===
+(none)
+=== go list -deps, non-stdlib ===
+(none)
+=== go mod graph ===
+quarantine go@1.23
+go@1.23 toolchain@go1.23
+=== notes ===
+go mod graph prints two edges naming go and toolchain. Those are the
+language and toolchain pseudo-modules Go 1.21 and later always emit.
+They are not requirements and there is no require block to remove.
+
+The unfiltered form of the non-stdlib grep also prints vendor/golang.org/x
+paths and crypto/internal/entropy/v1.0.0. Those live inside the Go
+distribution: net/http alone pulls in 16 of them. Reproduce with
+  go list -deps net/http | grep vendor/
+on an empty module. The first section above is the exact claim: no
+imported package belongs to any module except quarantine itself.

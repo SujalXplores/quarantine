@@ -1,0 +1,2 @@
+track = "C"
+pitch = "A local npm registry proxy that deletes disallowed versions from the packument and 403s the tarball, so a bad package fails the install instead of appearing in a report afterwards."

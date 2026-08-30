@@ -1,6 +1,15 @@
 # Built binary, produced by `make build`.
 quarantine
 quarantine.exe
+quarantine.exe~
 
 # Runtime cache and content addressed store, created by `quarantine up`.
 .quarantine/
+
+# Local configuration, which is per machine rather than per repository.
+quarantine.conf
+
+# Editor and OS noise.
+.DS_Store
+.idea/
+.vscode/

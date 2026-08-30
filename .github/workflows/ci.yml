@@ -1,0 +1,109 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    # Linux and macOS are the supported targets. The directory fsync after a
+    # rename is a documented no-op on Windows, so the store's durability
+    # guarantee does not hold there and it is not tested as if it did.
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      - name: gofmt
+        run: make fmt
+
+      - name: vet
+        run: make vet
+
+      - name: test
+        run: go test -race ./...
+
+      - name: no dependencies
+        run: |
+          make deps-proof
+          cat docs/deps-proof.txt
+          # The claim the project rests on. Fail loudly rather than in a diff.
+          test -z "$(go list -deps -f '{{if .Module}}{{if ne .Module.Path "quarantine"}}{{.ImportPath}}{{end}}{{end}}' ./...)"
+          ! grep -qE '^require' go.mod
+
+  reproducible:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      - name: the same source builds the same bytes
+        run: |
+          make build && a=$(sha256sum quarantine | cut -d' ' -f1)
+          rm -f quarantine
+          make build && b=$(sha256sum quarantine | cut -d' ' -f1)
+          echo "$a"
+          echo "$b"
+          test "$a" = "$b"
+
+  demo:
+    # Proves the headline claim end to end: a package with a postinstall script
+    # does not reach node_modules, and npm exits non-zero.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: build and write the offline fixture registry
+        run: make fixtures build
+
+      - name: audit exits 1 on a tree containing blocked packages
+        run: |
+          set +e
+          ./quarantine audit testdata/fixtures/app -upstream testdata/fixtures
+          code=$?
+          set -e
+          test "$code" -eq 1
+
+      - name: npm install of a package with a postinstall script fails
+        run: |
+          ./quarantine up -upstream testdata/fixtures -addr 127.0.0.1:4873 &
+          for _ in $(seq 1 50); do
+            curl -sf -o /dev/null http://127.0.0.1:4873/safe-pkg && break
+            sleep 0.2
+          done
+
+          mkdir -p /tmp/demo && cd /tmp/demo
+          echo '{"name":"demo","version":"0.1.0","private":true}' > package.json
+
+          set +e
+          npm install evil-pkg --registry http://127.0.0.1:4873 \
+            --cache /tmp/demo/npm-cache --no-audit --no-fund
+          code=$?
+          set -e
+
+          test "$code" -ne 0
+          test ! -e PWNED
+          test ! -e node_modules
+          echo "blocked: npm exited $code, no PWNED file, no node_modules"
